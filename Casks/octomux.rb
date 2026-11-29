@@ -1,6 +1,6 @@
 cask "octomux" do
-  version "0.7.2"
-  sha256 "af94b62b30d83d286d829cce73a02f1d1ea4d0f3e6a5d54fae68272497ba2c34"
+  version "0.7.3"
+  sha256 "cd3973c39ee48d94c4367bc4e6cb1f949304156e7fd3a09ee9b2738452e9122b"
 
   url "https://github.com/anilsenay/octomux/releases/download/v#{version}/Octomux-#{version}.dmg"
   name "Octomux"
